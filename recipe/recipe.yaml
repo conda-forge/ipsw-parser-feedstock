@@ -1,5 +1,5 @@
 context:
-  version: "1.12.0"
+  version: "1.13.0"
 
 package:
   name: ipsw-parser
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/i/ipsw_parser/ipsw_parser-${{ version }}.tar.gz
-  sha256: b11cf0343382222a37b5a69e8d11043a62a8c8d506ef98e45a4e44ca56ca3b3c
+  sha256: 7db3c528303daa9bb008d04a148314b99d35bf6c8e628bd3544d8e16ac9a8226
 
 build:
   number: 0
